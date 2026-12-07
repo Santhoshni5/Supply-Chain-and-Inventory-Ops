@@ -23,6 +23,10 @@ This project focuses on Supply Chain and Inventory Operations Analysis using Pow
 - Jupyter Notebook (.ipynb)
 - Inventory Dataset (.csv)
 
+ ## Dashboard Preview
+
+-![Supply Chain Inventory Dashboard](Supply_Chain_Inventory_Dashboard.png)
+
 ## Key Features
 
 - Inventory data analysis
